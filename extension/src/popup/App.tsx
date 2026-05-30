@@ -86,7 +86,10 @@ const App: React.FC = () => {
   return (
     <div className="popup-container">
       <div className="popup-header">
-        <h1 className="popup-title">VibeApply</h1>
+        <div className="popup-title-row">
+          <img src="/logo48.png" alt="VibeApply" className="popup-logo" />
+          <h1 className="popup-title">VibeApply</h1>
+        </div>
         <nav className="popup-nav">
           <button
             className={`nav-btn ${view === "upload" ? "active" : ""}`}

@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="extension/public/icons/icon128.png" alt="VibeApply" width="96" />
+  <img src="vibeapply_logo.png" alt="VibeApply" width="128" />
 
   # 🚀 VibeApply
 

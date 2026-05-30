@@ -25,11 +25,24 @@ body {
   color: white;
 }
 
+.popup-title-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.popup-logo {
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+}
+
 .popup-title {
   font-size: 20px;
   font-weight: 700;
-  margin-bottom: 12px;
   letter-spacing: -0.5px;
+  margin-bottom: 0;
 }
 
 .popup-nav {
